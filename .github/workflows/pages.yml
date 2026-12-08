@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "23 */2 * * *"
 permissions:
   contents: read
   pages: write
@@ -22,8 +24,9 @@ jobs:
         with:
           node-version: 22
       - run: npm install
-      - run: node --check eve.js && npm run build
-      - run: mkdir site && cp index.html eve.css eve.js gallery.bundle.js site/ && touch site/.nojekyll
+      - run: node --check eve.js && node --check market.js && npm run build
+      - run: node scripts/market.mjs
+      - run: mkdir site && cp index.html eve.css eve.js market.js market-data.json gallery.bundle.js site/ && touch site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

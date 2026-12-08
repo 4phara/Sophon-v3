@@ -1,2 +1,2 @@
 # SOPHON V3 — EVE'S SOPHONS
-Independent static preview. No PC or private credentials. HTB Labs synchronization pending. Projects stored locally with export. Enable GitHub Actions in Pages settings.
+Independent static preview. Mercury market data in EUR from CoinGecko; direct refresh and scheduled public snapshots. NEO HTB sync pending authorization. No private credentials or PC dependencies. Projects local only.
