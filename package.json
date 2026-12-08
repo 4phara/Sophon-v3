@@ -1,0 +1,12 @@
+{
+  "name": "sophon-eve",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild source/gallery.js --bundle --format=iife --minify --outfile=gallery.bundle.js"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "esbuild": "0.28.2"
+  }
+}
